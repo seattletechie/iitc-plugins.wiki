@@ -1,5 +1,3 @@
-# iitc-plugin: Show inactive age on map+
-
 ## What it does
 
 ## Installation/Usage
